@@ -1,0 +1,6 @@
+model\Employee.class
+model\Store.class
+model\Hall.class
+model\Student.class
+application\MainApp.class
+model\Person.class
